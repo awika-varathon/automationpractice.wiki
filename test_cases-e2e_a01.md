@@ -4,9 +4,13 @@
 **Test Case Type:** Test Function (Positive) 
 
 **Test Case Detail:**  
-* Buy '1 full-priced product' from card with payment method 'bank wire'
+* **Order:** 
+  - Buy '1 full-priced product' add product from ‘product card’ 
+* **Payment method:** 'bank wire'
+* **Delivery address:** 'My Address'
+* **Billing addres:** 'My Address' 
 
-**Expected Result:** Buy 1 full-priced product from card successfully with the order number. 
+**Expected Result:** Buy 1 full-priced products of the correct size, color, and qty successfully with the order number. 
 
 <details>
 <summary><b>Test case criteria</b></summary>
@@ -24,7 +28,7 @@
 </details>
 
 <details>
-<summary><b>2. Add:</b> Add a product to 'Cart' by clicking product card's button 'Add To Cart'.</summary>
+<summary><b>2. Add:</b> Add a product ‘Printed Dress’ to 'Cart' by clicking product card's button 'Add To Cart'.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/25e343bb-11f2-4e10-beb9-02e670468340" alt="e2e_a01-02" width="1000"/>
 </details>
 
@@ -35,7 +39,7 @@
 </details>
 
 <details>
-<summary><b>4. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct and click 'Check Out' button to checkout the order.</summary>
+<summary><b>4. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct and click 'Process to checkout' button to checkout the order.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/bbb7435e-c390-4ad6-a0c3-72ab6dcc329e" alt="e2e_a01-05" width="1000"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/6554c2d2-9999-4fcc-9d1d-a71a2f842841" alt="e2e_a01-06" width="1000"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/abc354ce-c74d-4790-990b-d2961b8ba9d8" alt="e2e_a01-07" width="1000"/>
@@ -48,7 +52,7 @@
 </details>
 
 <details>
-<summary><b>6. Checkout Step3:</b> Select a delivery address and billing address as 'My Address'. Check the delivery address's detail and billing address's detail are correct then click 'Check Out' button to checkout the order.</summary>
+<summary><b>6. Checkout Step3:</b> Select a delivery address and billing address as 'My Address'. Check the delivery address's detail and billing address's detail are correct then click 'Process to checkout' button to checkout the order.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/38c2c0e7-7de3-467c-a3b5-1b8682cb2c90" alt="e2e_a01-10" width="1000"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/18fa61b6-9f0a-487d-a3a9-c4c1327f2468" alt="e2e_a01-11" width="1000"/>
 </details>
