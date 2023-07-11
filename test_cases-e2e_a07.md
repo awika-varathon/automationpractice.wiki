@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the 1st product correctly and click 'Check Out' button to checkout the order.</summary>
+<summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the 1st product correctly.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/443a69b1-b683-4049-85db-cfd7dfdfaecc" alt="e2e_a07-03" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/7656142c-a6ab-46fa-8c12-af7a2c37349c" alt="e2e_a07-04" width="800"/>
 </details>
@@ -52,7 +52,7 @@
 </details>
 
 <details>
-<summary><b>6. Cart:</b> Check 'Cart' detail and total that adding 2nd the product correctly and click 'Check Out' button to checkout the order.</summary>
+<summary><b>6. Cart:</b> Check 'Cart' detail and total that adding 2nd the product correctly.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/4dc3c78f-d3e1-453f-a96a-c98b6a9b701b" alt="e2e_a07-08" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/f9093a07-1140-48f9-af0d-13b55d6976e6" alt="e2e_a07-09" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/6ecff643-38b2-4212-98d0-3cc2b3f9b568" alt="e2e_a07-10" width="800"/>
