@@ -64,14 +64,14 @@
 </details>
 
 <details>
-<summary><b>8. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct with 1st product only. </summary>
+<summary><b>8. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct with 2nd product only. </summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/dff615e2-6a2e-4b2b-842b-ac741520a01b" alt="e2e_d03-12-01" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/1e8d235b-f399-4069-8a99-fadb16825c46" alt="e2e_d03-12-02" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/9baf8737-3895-4b66-bfd0-b3fa0a111761" alt="e2e_d03-13" width="800"/>
 </details>
 
 <details>
-<summary><b>10. Cart:</b> Check 'Cart' detail and total are correct with 1st product only and click 'Process to checkout' button to checkout the order.</summary>
+<summary><b>10. Cart:</b> Check 'Cart' detail and total are correct with 2nd product only and click 'Process to checkout' button to checkout the order.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/5af0ae13-c267-4f17-9134-82bc5495d3d7" alt="e2e_d03-14" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/ac0d2686-06ac-448c-a821-7bc3a4e650f1" alt="e2e_d03-15" width="800"/>
 </details>
