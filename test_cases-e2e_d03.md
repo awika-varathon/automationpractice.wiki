@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the 1st product correctly and click 'Check Out' button to checkout the order.</summary>
+<summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the 1st product correctly.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/20a2298d-b430-453a-90c8-99c8f4444a98" alt="e2e_d03-03" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/3f89ed15-0a28-46b6-b41f-d8030e80623f" alt="e2e_d03-04" width="800"/>
 </details>
