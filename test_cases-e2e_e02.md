@@ -36,7 +36,9 @@
 
 <details>
 <summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the 1st product correctly.</summary>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/4e115d7e-b01f-4b17-8102-46e7d34e8f24" alt="e2e_e02-03" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/512f848f-57a8-4f3f-a92f-c2e81eb4c60b" alt="e2e_e02-04" width="800"/>
 </details>
 
@@ -62,7 +64,7 @@
 </details>
 
 <details>
-<summary><b>7. Edit:</b> Edit 2nd product’s qty from ‘3’ to ‘1’</summary>
+<summary><b>7. Edit:</b> Edit 2nd product’s qty from ‘3’ to ‘1’ from ‘Shopping Cart Summary'</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/2305c643-3056-4601-abe9-077b9c1be8f7" alt="e2e_e02-11-01" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/bd4c6167-2ccd-429e-be5f-f4e1b10cf53b" alt="e2e_e02-11-02" width="800"/>
 </details>
@@ -83,7 +85,7 @@
 <summary><b>9. Cart:</b> Check 'Cart' detail and total are correct from editing product’s qty and click 'Process to checkout' button to checkout the order.</summary>
 <br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/32c2ae70-d8fb-412e-9dba-976c7905c92e" alt="e2e_e02-15" width="800"/>
-<br><b>Order: 1</b><br>
+<br><b>Order: 2</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/c73758a7-487b-4957-a717-20c2434e99a3" alt="e2e_e02-16" width="800"/>
 <br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/5a7ec796-dcd5-4aef-983e-b2283702fa98" alt="e2e_e02-17" width="800"/>
