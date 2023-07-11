@@ -13,7 +13,7 @@
 **Expected Result:** Buy 3 full-priced products of the correct size, color, and qty successfully with the order number. 
 
 <details>
-<summary><b>Test case criteria</b></summary>
+<summary><b>Test Case Criteria</b></summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/b5aef164-5bfc-4996-98c3-6933fbd4b478" alt="e2e_a03-test-case" width="1000"/>
 </details>
 
@@ -45,14 +45,18 @@
 
 <details>
 <summary><b>4. Cart:</b> Check 'Cart' detail and total that adding the product correctly and click 'Check Out' button to checkout the order.</summary>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/214f9140-6ec1-4a25-9696-453e81fb9731" alt="e2e_a03-05" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/5853e999-ea1b-4d4a-b5f9-64adf1c6958e" alt="e2e_a03-06" width="800"/>
 </details>
 
 <details>
 <summary><b>5. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct and click 'Process to checkout' button to checkout the order.</summary>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/c569642d-f726-4519-b47e-fc9fe3e87cb8" alt="e2e_a03-07" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/1b87f7d7-85be-4dd5-84f2-b165e90950bf" alt="e2e_a03-08" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/93442b52-9dd3-465d-889e-5b150b4ff3b2" alt="e2e_a03-09" width="800"/>
 </details>
 
