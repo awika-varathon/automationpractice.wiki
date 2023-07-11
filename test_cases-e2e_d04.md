@@ -70,7 +70,7 @@
 
 <details>
 <summary><b>8. Cart:</b> Check 'Cart' detail and total are correct with 2nd product only and click 'Check Out' button to checkout the order.</summary>
-<br><b>Order: 2</b><br>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/b0b17746-0aca-44d4-b4e3-f4790cf05c0f" alt="e2e_d04-12" width="800"/>
 <br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/975baffd-e9eb-465d-8cdb-c4145b265bbf" alt="e2e_d04-13" width="800"/>
@@ -78,7 +78,7 @@
 
 <details>
 <summary><b>9. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct with 2nd product only.</summary>
-<br><b>Order: 2</b><br>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/4766af7b-0769-49b4-ae38-c0112651cae2" alt="e2e_d04-14-01" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/6021e90f-7cb9-49de-97a5-ff6badadabf3" alt="e2e_d04-14-02" width="800"/>
 <br><b>Order: Total</b><br>
