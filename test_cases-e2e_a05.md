@@ -34,14 +34,18 @@
 
 <details>
 <summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the product correctly and click 'Check Out' button to checkout the order.</summary>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/02734242-1fe8-421e-95e5-cf182e696a32" alt="e2e_a05-03" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/940da47b-7521-45b4-9c62-8b800001a901" alt="e2e_a05-04" width="800"/>
 </details>
 
 <details>
 <summary><b>4. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct and click 'Process to checkout' button to checkout the order.</summary>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/3f8f9b06-b2c9-42ea-a2be-7425c37c56dd" alt="e2e_a05-05" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/8b12ebc1-08fe-4788-a204-c3de421e9386" alt="e2e_a05-06" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/6bf58a64-36a8-4312-8247-a00f4349593c" alt="e2e_a05-07" width="800"/>
 </details>
 
