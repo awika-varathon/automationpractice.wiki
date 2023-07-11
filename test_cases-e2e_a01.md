@@ -13,7 +13,7 @@
 **Expected Result:** Buy 1 full-priced products of the correct size, color, and qty successfully with the order number. 
 
 <details>
-<summary><b>Test case criteria</b></summary>
+<summary><b>Test Case Criteria</b></summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/b33aa5ab-e51d-4c0e-bb69-68b8b80b9213" alt="e2e_a01-test-case" width="1000"/>
 </details>
 
