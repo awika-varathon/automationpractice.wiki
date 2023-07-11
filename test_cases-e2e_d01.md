@@ -35,7 +35,9 @@
 
 <details>
 <summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the product correctly.</summary>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/d65497f5-8083-4e27-8eb1-203a0df0c3c2" alt="e2e_d01-03" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/96144ad6-987b-43e2-8856-5e54274a75cf" alt="e2e_d01-04" width="800"/>
 </details>
 
