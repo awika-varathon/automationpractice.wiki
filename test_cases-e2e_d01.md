@@ -24,7 +24,7 @@
 
 **Test Step Image:**
 <details>
-<summary><b>1. Visit:</b> Visit 'Dress' page.</summary>
+<summary><b>1. Visit:</b> Visit 'Women' page.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/e8f5fde1-884d-488a-93ac-878214bd598b" alt="e2e_d01-01" width="800"/>
 </details>
 
