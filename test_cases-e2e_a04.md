@@ -35,13 +35,13 @@
 </details>
 
 <details>
-<summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the 1st product correctly and click 'Check Out' button to checkout the order.</summary>
+<summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the 1st product correctly.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/a83a94e7-cb80-4ab8-94d1-0037381ebb21" alt="e2e_a04-03" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/daa38b06-389f-4a86-8216-68a4469add92" alt="e2e_a04-04" width="800"/>
 </details>
 
 <details>
-<summary><b>4. View:</b> Visit 'Women' page and view product’s detail of ‘Faded Short Sleeve T-shirts’  by clicking product card's button 'More'.</summary>
+<summary><b>4. View:</b> Visit 'Women' page and view product’s detail of ‘Faded Short Sleeve T-shirts’ by clicking product card's button 'More'.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/58805e55-5883-4913-a7eb-39f14dc37f40" alt="e2e_a04-05" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/a4f4d008-f947-4772-9276-5c01ee568719" alt="e2e_a04-06" width="800"/>
 </details>
