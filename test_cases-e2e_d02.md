@@ -14,7 +14,7 @@
 **Expected Result:** 'Cart' and 'Shopping Cart Summary' show no product selected.
 
 <details>
-<summary><b>Test case criteria</b></summary>
+<summary><b>Test Case Criteria</b></summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/a7e48544-fcad-46e3-aafb-d82065c08fda" alt="e2e_d02-test-case" width="1000"/>
 </details>
 
