@@ -36,7 +36,9 @@
 
 <details>
 <summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the 1st product correctly.</summary>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/35a195f9-b5e5-4d8f-ae30-404943c9b2c1" alt="e2e_d04-03" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/c74ae3d5-07b4-4f43-993b-4fb54b45fb3c" alt="e2e_d04-04" width="800"/>
 </details>
 
@@ -53,8 +55,11 @@
 
 <details>
 <summary><b>6. Cart:</b> Check 'Cart' detail and total that adding 2nd the product correctly.</summary>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/092e99dd-2580-48d7-94b2-87da44ab9653" alt="e2e_d04-08" width="800"/>
+<br><b>Order: 2</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/f531e248-48ef-45cc-b4ca-f5ffa2b3fe93" alt="e2e_d04-09" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/325401e7-941d-4ed9-89ed-d06eb739bd93" alt="e2e_d04-10" width="800"/>
 </details>
 
@@ -65,14 +70,18 @@
 
 <details>
 <summary><b>8. Cart:</b> Check 'Cart' detail and total are correct with 2nd product only and click 'Check Out' button to checkout the order.</summary>
+<br><b>Order: 2</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/b0b17746-0aca-44d4-b4e3-f4790cf05c0f" alt="e2e_d04-12" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/975baffd-e9eb-465d-8cdb-c4145b265bbf" alt="e2e_d04-13" width="800"/>
 </details>
 
 <details>
 <summary><b>9. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct with 2nd product only.</summary>
+<br><b>Order: 2</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/4766af7b-0769-49b4-ae38-c0112651cae2" alt="e2e_d04-14-01" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/6021e90f-7cb9-49de-97a5-ff6badadabf3" alt="e2e_d04-14-02" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/ea05fe21-5817-4810-a576-2293d5ceff53" alt="e2e_d04-15" width="800"/>
 </details>
 
