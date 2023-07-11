@@ -35,7 +35,9 @@
 
 <details>
 <summary><b>3. Cart:</b> Check 'Cart' detail and total that adding the product correctly and click 'Check Out' button to checkout the order.</summary>
+<br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/fe401fc6-acee-4514-a061-82cd92122851" alt="e2e_d02-03" width="800"/>
+<br><b>Order: Total</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/2c3aed45-0a95-497a-9a1b-8d00f5c79c0d" alt="e2e_d02-04" width="800"/>
 </details>
 
@@ -47,7 +49,6 @@
 <details>
 <summary><b>5. Checkout Step1:</b> Check 'Shopping Cart Summary' that no product selected.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/fc00e99e-c948-4ae4-a7ff-71af3d4fb801" alt="e2e_d02-06" width="800"/>
-
 </details>
 
 <details>
