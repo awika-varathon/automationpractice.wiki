@@ -2,7 +2,7 @@
 ***
 #### [How To](https://github.com/awika-varathon/automationpractice/wiki/how_to)
 - [How To Run Test](https://github.com/awika-varathon/automationpractice/wiki/how_to#how-to-run-test)
-- [How To Set Test Criteria](https://github.com/awika-varathon/automationpractice/wiki/how_to#how-to-set-test-criteria)
+- [How To Set Test Case Criteria](https://github.com/awika-varathon/automationpractice/wiki/how_to#how-to-set-test-case-criteria)
 ***
 #### [Website Element Guide](https://github.com/awika-varathon/automationpractice/wiki/Website-Element-Guide)
 - [PDF Website Element Guide](https://github.com/awika-varathon/automationpractice/wiki/Website-Element-Guide#pdf-website-element-guide)
