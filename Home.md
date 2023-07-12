@@ -9,8 +9,8 @@
 
 # Project Progress
 
-**Timeline**: October - November 2022, July 2023<br>
-**Progress:** Work in progress to re-coding and writing github's wiki (Update 06 Jul 2023)
+**Developing Timeline**: **October - November 2022 & July 2023**<br>
+**Progress:** **Done re-coding and writing github's wiki (Update 12 July 2023)**
 
 I had been working on this project since around October 2022 with the old website (http://www.automationpractice.com) till November 2022 and paused because of my full-time job. I continued working on this project again in July 2023 when the old website was not available anymore and moved to the new website (http://www.automationpractice.pl) where some of the website's functions do not work correctly. (e.g. Popup 'Product detail view' views error message, Shopping-Cart Summary Step 3 can't do 'Proceed to checkout'  and returns error, etc.) 
 
