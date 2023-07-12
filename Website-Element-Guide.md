@@ -27,6 +27,15 @@ Here, I moved all website element guides from coda.io in this project.
 
 From [Project Progress](https://github.com/awika-varathon/automationpractice/wiki#project-progress), I re-coded test scripts to work on the new website with changes between the old website and the new website.
 
+### Website's url 
+<b>The old website: </b>[automationpractice.com](http://www.automationpractice.com/)<br>
+<b>The new website: </b>[automationpractice.pl](https://www.automationpractice.pl/)<br><br>
+**Solution:** 
+* Changed baseURL in config to the new website's url.
+* Fixed function in test scripts which refer website's url to the new website's url.
+
+***
+
 ### Price text decimal 
 <details>
 <summary><b>The old website: </b>Shows all price texts with 2 decimals.</summary>
