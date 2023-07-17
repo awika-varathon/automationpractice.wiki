@@ -16,7 +16,7 @@
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
-<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/b41bd816-29ad-4c69-90e3-6fa558619f10" alt="e2e_a07-test-case" width="1000"/>
+<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/af690b63-4006-4a78-802f-f9469364bb34" alt="e2e_a07-test-case" width="1000"/>
 </details>
 
 ## Test Step
@@ -91,7 +91,7 @@
 </details>
 
 <details>
-<summary><b>10. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct and click 'Process to checkout' button to checkout the order.</summary>
+<summary><b>10. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct and click 'Proceed to checkout' button to checkout the order.</summary>
 <br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/0bda7141-268a-40a9-8805-2abfd05e4bdc" alt="e2e_a07-18-01" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/36eaaa94-73f6-45a2-8fc4-606fc79de0b5" alt="e2e_a07-18-02" width="800"/>
@@ -112,7 +112,7 @@
 </details>
 
 <details>
-<summary><b>12. Checkout Step3:</b> Select a delivery address as 'Invoice Address' and billing address as 'My Address'. Check the delivery address's detail and billing address's detail are correct </summary>
+<summary><b>12. Checkout Step3:</b> Select a delivery address as 'Invoice Address' and billing address as 'My Address'. Check the delivery address's detail and billing address's detail are correct then click 'Proceed to checkout' button to checkout the order.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/a98f60d0-2148-49f3-9e67-a016d39beb39" alt="e2e_a07-24" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/388fb434-2a9a-437c-8532-7815590dd24e" alt="e2e_a07-25" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/28bdd4fe-34bb-4e99-b793-37978c3044df" alt="e2e_a07-26" width="800"/>
