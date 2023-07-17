@@ -14,7 +14,7 @@
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
-<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/d21b8469-2ec7-4544-af1b-e8e312102c1a" alt="e2e_d01-test-case" width="1000"/>
+<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/730213f1-f570-4b0d-ba49-b1cc80ed4e57" alt="e2e_d01-test-case" width="1000"/>
 </details>
 
 
