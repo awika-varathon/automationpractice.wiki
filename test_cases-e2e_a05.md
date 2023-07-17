@@ -14,7 +14,7 @@
 
 <details>
 <summary><b>Test Case Criteria</b></summary>
-<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/50a6935f-3797-4115-b690-f51362b75006" alt="e2e_a05-test-case" width="1000"/>
+<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/d4d4c56f-15c0-4a0c-b137-5aff86c1e035" alt="e2e_a05-test-case" width="1000"/>
 </details>
 
 ## Test Step
@@ -41,7 +41,7 @@
 </details>
 
 <details>
-<summary><b>4. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct and click 'Process to checkout' button to checkout the order.</summary>
+<summary><b>4. Checkout Step1:</b> Check 'Shopping Cart Summary' order's detail and order's total are correct and click 'Proceed to checkout' button to checkout the order.</summary>
 <br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/3f8f9b06-b2c9-42ea-a2be-7425c37c56dd" alt="e2e_a05-05" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/8b12ebc1-08fe-4788-a204-c3de421e9386" alt="e2e_a05-06" width="800"/>
@@ -56,7 +56,7 @@
 </details>
 
 <details>
-<summary><b>6. Checkout Step3:</b> Select a delivery address as 'My Address' and billing address as 'Invoice Address'. Check the delivery address's detail and billing address's detail are correct then click 'Process to checkout' button to checkout the order.</summary>
+<summary><b>6. Checkout Step3:</b> Select a delivery address as 'My Address' and billing address as 'Invoice Address'. Check the delivery address's detail and billing address's detail are correct then click 'Proceed to checkout' button to checkout the order.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/5cc1812b-f072-460d-a1a9-5f4b1f55ac8b" alt="e2e_a05-10" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/f077d144-16f1-4790-b065-fa7b928e792a" alt="e2e_a05-11" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/dfb4ee67-a51c-4667-b53a-e13b493036b2" alt="e2e_a05-12" width="800"/>
