@@ -15,7 +15,7 @@
 
 <details>
 <summary><b>Test case criteria</b></summary>
-<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/cb20c57b-ef95-422e-9ea2-92f1cb40d4f6" alt="e2e_e01-test-case" width="1000"/>
+<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/85994474-f878-480f-b7e4-b2ad39eaefe8" alt="e2e_e01-test-case" width="1000"/>
 </details>
 
 ## Test Step
@@ -57,7 +57,7 @@
 </details>
 
 <details>
-<summary><b>7. Cart:</b> Check 'Cart' detail and total are correct from editing product’s qty and click 'Process to checkout' button to checkout the order.</summary>
+<summary><b>7. Cart:</b> Check 'Cart' detail and total are correct from editing product’s qty and click 'Proceed to checkout' button to checkout the order.</summary>
 <br><b>Order: 1</b><br>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/daaab8f0-985a-4626-add1-62de859eea56" alt="e2e_e01-08" width="800"/>
 <br><b>Order: Total</b><br>
@@ -71,7 +71,7 @@
 </details>
 
 <details>
-<summary><b>9. Checkout Step3:</b> Select a delivery address and billing address as 'My Address'. Check the delivery address's detail and billing address's detail are correct then click 'Process to checkout' button to checkout the order.</summary>
+<summary><b>9. Checkout Step3:</b> Select a delivery address and billing address as 'My Address'. Check the delivery address's detail and billing address's detail are correct then click 'Proceed to checkout' button to checkout the order.</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/b475a53a-6a5c-4018-8a05-939f0c67c7cb" alt="e2e_e01-12" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/abe2282a-8f83-48c0-a17d-183380f2d634" alt="e2e_e01-13" width="800"/>
 </details>
