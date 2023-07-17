@@ -21,16 +21,16 @@
 
 
 ## How To Set Test Case Criteria
-After running the spec, `[1st it]` script will get the criteria value from the sheet the same name as the test case name that is set in e2eTestCaseArray in the Excel file name: `testCase_e2eTest.xlsx` in the folder: `cypress/fixtures/testCase` and convert the criteria value as an object array to control actions of each product order and check the product's detail and product total in 'Cart' and 'Shopping-Cart Summary' after each product order's action and total products order in 'Process to checkout' till Step 06. Order Confirmation.
+After running the spec, `[1st it]` script will get the criteria value from the sheet the same name as the test case name that is set in e2eTestCaseArray in the Excel file name: `testCase_e2eTest.xlsx` in the folder: `cypress/fixtures/testCase` and convert the criteria value as an object array to control actions of each product order and check the product's detail and product total in 'Cart' and 'Shopping-Cart Summary' after each product order's action and total products order in 'Proceed to checkout' till Step 06. Order Confirmation.
 
 <details>
 <summary><b>1st it: </b>Get test case detail from Excel</summary>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/80927515-e261-459f-9cb5-2640e28b5557" alt="criterial-1" width="800"/>
-<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/6bdd5f8b-307e-4699-8108-906a1e6b113c" alt="criterial-2" width="800"/>
+<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/fd5aaefc-8524-4ad8-bb43-ec51e7a2b9db" alt="criterial-2" width="800"/>
 <img src="https://github.com/awika-varathon/automationpractice/assets/109526119/09a29a09-147c-4b43-956d-e538d14efd95" alt="criterial-3" width="800"/>
 </details>
 
-After that `[2nd it]` script will loop the object array 'orderLists' to do each product order's action as the set in criteria value which has 3 actions can do to the product are 'add', 'delete', and 'edit' and check this product detail and product total in 'Cart'. Then the last product order's action does 'Process to checkout'  to 'Shopping-Cart Summary' and checks the total products order >> selects a delivery address and an invoice address >> selects shipping >> selects payment and gets an order number from the order confirmation.
+After that `[2nd it]` script will loop the object array 'orderLists' to do each product order's action as the set in criteria value which has 3 actions can do to the product are 'add', 'delete', and 'edit' and check this product detail and product total in 'Cart'. Then the last product order's action does 'Proceed to checkout'  to 'Shopping-Cart Summary' and checks the total products order >> selects a delivery address and an invoice address >> selects shipping >> selects payment and gets an order number from the order confirmation.
 
 <details>
 <summary><b>2nd it: </b>Start e2e test in website</summary>
@@ -42,18 +42,20 @@ After that `[2nd it]` script will loop the object array 'orderLists' to do each 
 ### Test Cases Criteria: Based on [**test cases**](https://github.com/awika-varathon/automationpractice/wiki/test_cases) in the Excel file name: `testCase_e2eTest.xlsx` 
 
 <details>
-<summary><b>Test Case: Add (e2e_a01-e2e_a07) </b>Add products to cart (e.g. 1 product, 2 products, discount product) => Process to checkout to Shopping-Cart Summary</summary>
-<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/be90dcb5-e59a-4737-8a5f-c621c5451c08" alt="criterial-add" width="800"/>
+<summary><b>Test Case: Add (e2e_a01-e2e_a07) </b>Add products to cart (e.g. 1 product, 2 products, discount product) => Proceed to checkout to Shopping-Cart Summary</summary>
+<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/14c2e660-aed0-4609-9c95-4f0fc6da8f34" alt="criterial-add" width="800"/>
+![image](https://github.com/awika-varathon/automationpractice/assets/109526119/14c2e660-aed0-4609-9c95-4f0fc6da8f34)
+
 </details>
 
 <details>
-<summary><b>Test Case: Delete (e2e_d01-e2e_d04) </b>Add products to cart and delete added products in cart => Process to checkout to Shopping-Cart Summary</summary>
-<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/c788de62-c103-470c-9924-892c2cbda7fc" alt="criterial-delete" width="800"/>
+<summary><b>Test Case: Delete (e2e_d01-e2e_d04) </b>Add products to cart and delete added products in cart => Proceed to checkout to Shopping-Cart Summary</summary>
+<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/e74c5038-0753-41ea-8cde-63fe760985f2" alt="criterial-delete" width="800"/>
 </details>
 
 <details>
-<summary><b>Test Case: Edit (e2e_e01-e2e_e02) </b>Add products to cart => Process to checkout to Shopping-Cart Summary => Edit products in Shopping-Cart Summary's table</summary>
-<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/362882fc-8b43-4363-96e8-18bb871dda27" alt="criterial-edit" width="800"/>
+<summary><b>Test Case: Edit (e2e_e01-e2e_e02) </b>Add products to cart => Proceed to checkout to Shopping-Cart Summary => Edit products in Shopping-Cart Summary's table</summary>
+<img src="https://github.com/awika-varathon/automationpractice/assets/109526119/beadc0e0-b43d-4e7c-bc6d-470e03bd4195" alt="criterial-edit" width="800"/>
 </details>
 
 ***
@@ -81,10 +83,10 @@ After that `[2nd it]` script will loop the object array 'orderLists' to do each 
   * **card**   Add by clicking the button 'Add To Cart' from the product card.
   * **more** Add by clicking the button 'More' from the product card then click the button 'Add To Cart' on the view detail page.
   * **quickview** Add by clicking the button 'Quickview' from the product card then clicks the button 'Add To Cart' on the quick view popup. 
-* **processToCheckoutFrom (Optional)**(Last product order only) Do process to checkout from (e.g. 'addProductWindow') 
-  * **addProductWindow** Click the button 'Process to checkout' from the popup after adding a product (The new website can't do anymore. [Ref.](https://github.com/awika-varathon/automationpractice/wiki/Website-Element-Guide#popup-after-adding-a-product)
+* **proceedToCheckoutFrom (Optional)**(Last product order only) Do proceed to checkout from (e.g. 'addProductWindow') 
+  * **addProductWindow** Click the button 'Proceed to checkout' from the popup after adding a product (The new website can't do anymore. [Ref.](https://github.com/awika-varathon/automationpractice/wiki/Website-Element-Guide#popup-after-adding-a-product)
   * **cartHeader** Click the button 'Check out' from 'Cart'
-  * **''** If the last product order sets as blank and not already on 'Shopping-Cart Summary' page, scripts will auto do process to checkout from click the button 'Check out' from 'Cart'
+  * **''** If the last product order sets as blank and not already on 'Shopping-Cart Summary' page, scripts will auto do proceed to checkout from click the button 'Check out' from 'Cart'
 * **deletedThisOrderFrom (Optional)** For Action 'Delete' only, delete this product order's no from (e.g. 'cartHeader') 		
   * **cartHeader** Click the button ‘x’ of this product in 'Cart'
   * **shoppingCartSummary** Click the button ‘trash’ of this product in the summary table in Shopping-Cart Summary page.
